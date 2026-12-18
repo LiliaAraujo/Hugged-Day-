@@ -1,0 +1,6 @@
+{
+  "name": "Iara",
+  "description": "Assistente de inteligência artificial com modos ChatGPT, Gemini e Grok, pesquisa na web em tempo real e análise multimodal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
